@@ -10,13 +10,13 @@ Ytimet | 2
 Levytila | 100 GB
 Verkko | NAT
 
-** Käyttöjärjestelmä on Windows 18 pro 22H2. Asennusmedia löytyy Rasekon versiosta seuraavasta polusta: 
+** Käyttöjärjestelmä on Windows 18 pro 22H2. Asennusmedia löytyy Rasekon versiosta seuraavasta polusta: **
 
 `\\10.66.0.162\image` Kirjautuminen tehdään käyttäjätunnuksella `fileread`ja salasana `Q2werty`
 
 Virtuaalikoneen käyttäjäksi luodaan paikallinen käyttäjätunnus omalla nimellä, esim. `Marcus`
 
-** Sovellukset 
+** Sovellukset **
 
 Virtuaalikoneeseen asennettiin seuraavat sovellukset:
 | Sovellus | Käyttötarkoitus | Latausosoite |
