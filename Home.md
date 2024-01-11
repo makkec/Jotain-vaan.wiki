@@ -18,7 +18,7 @@ Virtuaalikoneen käyttäjäksi luodaan paikallinen käyttäjätunnus omalla nime
 
 ** Sovellukset 
 
-Virtuaalikoneeseen asennettiin seuraavat sovellukset: 
+Virtuaalikoneeseen asennettiin seuraavat sovellukset:
 | Sovellus | Käyttötarkoitus | Latausosoite |
 ShareX | Kuvankaappaus ja kuvien editointi | `https://getsharex.com/`
 Draw.io Desktop | Kaavioiden piirto-ohjelma | `https://github.com/jgraph/drawio-desktop/`
